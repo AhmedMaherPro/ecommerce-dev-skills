@@ -15,6 +15,48 @@ Agent skills that make AI coding assistants (Claude Code, Codex, Cursor, and oth
 
 Every platform also gets a **security and conventions scan** with rules written for store code: SQL built from request data, admin endpoints without permission checks, webhooks without signature checks, WooCommerce order code that breaks on HPOS, Magento admin controllers that skip authentication, unescaped Liquid and Handlebars output, committed API keys, disabled TLS verification, and more.
 
+## Works with
+
+Any AI coding tool that supports the [Agent Skills standard](https://agentskills.io), including:
+
+| AI tool | Install with `-a` | Skills folder |
+|---|---|---|
+| **Claude Code** | `claude-code` | `.claude/skills/` (or install as a Claude Code plugin) |
+| **OpenAI Codex** | `codex` | `.agents/skills/` |
+| **Google Antigravity** | `antigravity` | `.agents/skills/` |
+| **Gemini CLI** | `gemini-cli` | `.agents/skills/` |
+| **Cursor** | `cursor` | `.agents/skills/` |
+| **GitHub Copilot** | `github-copilot` | set by the installer |
+| **Windsurf** | `windsurf` | set by the installer |
+| **Cline** | `cline` | set by the installer |
+| **Roo Code** | `roo` | set by the installer |
+| **Kilo Code** | `kilo` | set by the installer |
+| **OpenCode** | `opencode` | set by the installer |
+| **Kiro CLI** | `kiro-cli` | set by the installer |
+| **Amp** | `amp` | set by the installer |
+| **Goose** | `goose` | set by the installer |
+| **Junie (JetBrains)** | `junie` | set by the installer |
+| **Trae** | `trae` | set by the installer |
+| **Zed** | `zed` | set by the installer |
+| **Warp** | `warp` | set by the installer |
+| **Qwen Code** | `qwen-code` | set by the installer |
+| **Continue** | `continue` | set by the installer |
+
+Install into every AI tool on your machine at once:
+```bash
+npx skills add AhmedMaherPro/ecommerce-dev-skills --all
+```
+
+<details>
+<summary>All supported AI tools (80+)</summary>
+
+AdaL, AiderDesk, Amp, Antigravity, Antigravity CLI, AstrBot, Augment, Autohand Code CLI, Claude Code, Cline, CodeArts Agent, CodeBuddy, Codemaker, Code Studio, Codex, Command Code, Continue, Cortex Code, Crush, Cursor, Deep Agents, Devin for Terminal, Dexto, Droid, Eve, Firebender, ForgeCode, fx, Gemini CLI, GitHub Copilot, Goose, Grok Build, Hermes Agent, IBM Bob, iFlow CLI, inference.sh, Jazz, Junie, Kilo Code, Kimchi, Kimi Code CLI, Kiro CLI, Kode, Lingma, Loaf, MCPJam, MiniMax Code, Mistral Vibe, Moxby, Mux, Neovate, Ona, OpenClaw, OpenCode, OpenHands, Pi, Pochi, Posit Assistant, PromptScript, Qoder, Qwen Code, Reasonix, Replit, Roo Code, Rovo Dev, Sarvam Code, Tabnine CLI, Terramind, Tinycloud, Trae, Warp, Windsurf, ZCode, Zed, Zencoder, Zenflow.
+
+This is the list of tools the `skills` installer supports (`npx skills add --help`). We tested the skills in Claude Code, Codex, Gemini CLI, Antigravity and Cursor.
+</details>
+
+Tools without skill support can still use the rules through [AGENTS.md](AGENTS.md).
+
 ## Why this is different
 
 Most coding skills are a page of advice. This one is advice **plus verification**:
