@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<ruleset name="WooCommerce-Extension">
+    <description>WordPress Coding Standards, with WooCommerce's own capabilities registered so that correct permission checks are not reported as unknown capabilities.</description>
+    <rule ref="WordPress"/>
+    <rule ref="WordPress.WP.Capabilities">
+        <properties>
+            <property name="custom_capabilities" type="array">
+                <element value="manage_woocommerce"/>
+                <element value="view_woocommerce_reports"/>
+                <element value="view_admin_dashboard"/>
+                <element value="edit_shop_orders"/>
+                <element value="read_shop_order"/>
+                <element value="edit_shop_order"/>
+                <element value="delete_shop_order"/>
+                <element value="publish_shop_orders"/>
+                <element value="edit_products"/>
+                <element value="read_product"/>
+                <element value="edit_product"/>
+                <element value="delete_product"/>
+                <element value="publish_products"/>
+                <element value="edit_shop_coupons"/>
+                <element value="edit_shop_coupon"/>
+                <element value="manage_product_terms"/>
+                <element value="assign_product_terms"/>
+            </property>
+        </properties>
+    </rule>
+</ruleset>

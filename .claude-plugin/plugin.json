@@ -1,0 +1,27 @@
+{
+  "name": "ecommerce-dev-skills",
+  "version": "1.0.0",
+  "description": "Write and review e-commerce code (Magento, WordPress/WooCommerce, Shopify, PrestaShop, OpenCart, Shopware, Drupal, BigCommerce) to each platform's rules, verified with the platform's official checkers and a store-focused security scan.",
+  "author": {
+    "name": "AhmedMaherPro",
+    "url": "https://github.com/AhmedMaherPro"
+  },
+  "homepage": "https://github.com/AhmedMaherPro/ecommerce-dev-skills",
+  "repository": "https://github.com/AhmedMaherPro/ecommerce-dev-skills",
+  "license": "MIT",
+  "keywords": [
+    "magento",
+    "adobe-commerce",
+    "woocommerce",
+    "wordpress",
+    "shopify",
+    "prestashop",
+    "opencart",
+    "shopware",
+    "drupal",
+    "bigcommerce",
+    "ecommerce",
+    "security",
+    "code-review"
+  ]
+}

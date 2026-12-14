@@ -1,0 +1,16 @@
+{
+  "name": "ahmedmaherpro",
+  "owner": {
+    "name": "AhmedMaherPro",
+    "url": "https://github.com/AhmedMaherPro"
+  },
+  "description": "Free agent skills for e-commerce development: platform rules plus automatic verification for Magento, WordPress/WooCommerce, Shopify, PrestaShop, OpenCart, Shopware, Drupal and BigCommerce.",
+  "plugins": [
+    {
+      "name": "ecommerce-dev-skills",
+      "source": "./",
+      "description": "Platform-aware coding and review skills for Magento, WordPress/WooCommerce, Shopify, PrestaShop, OpenCart, Shopware, Drupal and BigCommerce, with verification scripts.",
+      "version": "1.0.0"
+    }
+  ]
+}

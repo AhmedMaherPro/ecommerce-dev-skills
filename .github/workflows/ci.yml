@@ -1,0 +1,38 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Self-tests
+        run: bash tests/run.sh
+      - name: ShellCheck
+        run: shellcheck -S warning skills/commerce-dev/scripts/*.sh tests/run.sh
+      - name: Python syntax
+        run: python3 -m py_compile skills/commerce-dev/scripts/scan.py
+      - name: Agent Skills spec (official validator)
+        run: |
+          pip install skills-ref
+          for d in skills/*/; do agentskills validate "$d"; done
+  checkers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer
+      - name: Install official checkers
+        run: bash skills/commerce-dev/scripts/install_tools.sh all
+      - name: Clean fixtures pass the official checkers, vulnerable ones fail
+        run: |
+          export COMMERCE_TOOLS_DIR="$HOME/.cache/commerce-dev-tools"
+          bash skills/commerce-dev/scripts/verify.sh magento tests/fixtures/magento-good
+          bash skills/commerce-dev/scripts/verify.sh woocommerce tests/fixtures/woo-good
+          bash skills/commerce-dev/scripts/verify.sh prestashop tests/fixtures/ps-good
+          ! bash skills/commerce-dev/scripts/verify.sh magento tests/fixtures/magento-bad
+          ! bash skills/commerce-dev/scripts/verify.sh woocommerce tests/fixtures/woo-bad

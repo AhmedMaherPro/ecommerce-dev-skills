@@ -1,0 +1,4 @@
+bad_mod.export:
+  path: '/bad/export'
+  defaults:
+    _controller: '\Drupal\bad_mod\Controller\Export::run'

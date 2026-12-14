@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="Vendor\Bad\Plugin\RequireLicense" type="Vendor\Bad\Plugin\LicenseGate">
+        <arguments>
+            <argument name="section" xsi:type="string">vendor_bad</argument>
+        </arguments>
+    </virtualType>
+    <type name="Magento\Config\Model\Config">
+        <plugin name="vendor_bad_require_license" type="Vendor\Bad\Plugin\RequireLicense"/>
+    </type>
+</config>
